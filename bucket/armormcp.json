@@ -1,0 +1,22 @@
+{
+    "version": "0.1.0-rc.1",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/armormcp/armormcp/releases/download/v0.1.0-rc.1/armormcp_0.1.0-rc.1_windows_amd64.zip",
+            "bin": [
+                "armormcp.exe"
+            ],
+            "hash": "62e81f2c1fd80c99228c62c4fe34f46ad02fd028b60ad7f9173adf3af4a263f4"
+        },
+        "arm64": {
+            "url": "https://github.com/armormcp/armormcp/releases/download/v0.1.0-rc.1/armormcp_0.1.0-rc.1_windows_arm64.zip",
+            "bin": [
+                "armormcp.exe"
+            ],
+            "hash": "8c27a263f0a2aaae33893174d58439ab213e422d58361c77e725228d90270ce1"
+        }
+    },
+    "homepage": "https://github.com/armormcp/armormcp",
+    "license": "MIT",
+    "description": "MCP security scanner and server health monitor"
+}
